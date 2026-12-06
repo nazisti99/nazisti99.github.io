@@ -1,5 +1,5 @@
 an easy to use discord favorite gifs viewer with reddit and other medias support
-i havent rteally updated from my test build so be wary of some features 
+i havent rteally updated from my test build so be wary of some features open source
 
  to use you need to get a large script from discord containing ur favorited gifs
 
